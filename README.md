@@ -113,7 +113,9 @@ python -m unittest discover -s tests -v
 The unit tests use scripted generators and checkers, so they run without Lean
 installed.
 
-Run `python -m proof_repair.cli --help` to see every option. Inspect the benchmark:
+Run `python -m proof_repair.cli --help` to see every option. Commands read
+`data/benchmark.jsonl` by default; pass `--benchmark <path>` to use another
+JSONL corpus. Inspect the benchmark:
 
 ```powershell
 python -m proof_repair.cli --list-benchmark
