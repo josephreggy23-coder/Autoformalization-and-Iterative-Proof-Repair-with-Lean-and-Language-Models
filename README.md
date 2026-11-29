@@ -156,7 +156,8 @@ from proof_repair.verifier import LeanVerifier
 ```
 
 Create a `RepairEngine(MyGenerator(), LeanVerifier(), max_repairs=3)` and
-run it over a chosen benchmark split. Persist the resulting `Attempt` records
+run it over a chosen benchmark split. With `max_repairs=3`, each example gets at
+most four Lean checks: the initial attempt plus three repairs. Persist the resulting `Attempt` records
 with `write_attempts(...)`, and compute summary metrics with `summarize(...)`.
 Keeping provider credentials and model calls outside the core package makes the
 experiment reproducible without hard-coding a vendor or exposing secrets.
