@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="Proof Repair: verify track" width="100%"></p>
+
 # Verified Mathematical Reasoning
 **Autoformalization and iterative proof repair with Lean 4**
 
