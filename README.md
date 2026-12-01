@@ -113,6 +113,9 @@ python -m unittest discover -s tests -v
 The unit tests use scripted generators and checkers, so they run without Lean
 installed.
 
+With `--check`, the exit code is `0` if Lean accepts the theorem and `1` if it is
+rejected, so the command can be used in scripts.
+
 Run `python -m proof_repair.cli --help` to see every option. Commands read
 `data/benchmark.jsonl` by default; pass `--benchmark <path>` to use another
 JSONL corpus. Inspect the benchmark:
